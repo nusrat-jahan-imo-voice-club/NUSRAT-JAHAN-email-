@@ -1,0 +1,6 @@
+{
+  "name": "ইমুতে যুক্ত হোন",
+  "description": "Nusrat Jahan কে জিমেইল এর মাধ্যমে ইমুতে যুক্ত করার অনুরোধ পাঠানোর আধুনিক মোবাইল অ্যাপ্লিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
